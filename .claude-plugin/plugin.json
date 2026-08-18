@@ -1,0 +1,9 @@
+{
+  "name": "swarm-skill",
+  "description": "Multi-agent codebase audit skill for Claude Code — spawns parallel subagents (security, performance, tests, architecture, dead-code) and synthesizes their findings into a prioritized action plan.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Zintellix"
+  },
+  "license": "MIT"
+}

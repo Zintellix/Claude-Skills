@@ -1,0 +1,11 @@
+{
+  "name": "swarm-skill",
+  "owner": { "name": "Zintellix" },
+  "plugins": [
+    {
+      "name": "swarm-skill",
+      "source": "./",
+      "description": "Multi-agent codebase audit skill: spawns parallel subagents to find security, performance, test, architecture, and dead-code issues, then synthesizes a prioritized fix plan."
+    }
+  ]
+}
