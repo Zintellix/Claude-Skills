@@ -1,4 +1,4 @@
-# swarm-skill
+# Swarm-Skill
 
 A [Claude Code](https://claude.com/claude-code) plugin that runs a parallel swarm of specialized subagents over a codebase - security, performance, tests, architecture, and dead code - then synthesizes their findings into one deduplicated, severity-ranked action plan. Optionally executes fixes for approved findings.
 
