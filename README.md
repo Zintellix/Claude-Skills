@@ -48,6 +48,8 @@ On large repos (roughly 150+ files), the skill asks you to confirm scope before 
 /swarm status
 /swarm show SEC-01
 /swarm execute critical
+/swarm execute high
+/swarm execute medium
 /swarm execute SEC-01
 ```
 
