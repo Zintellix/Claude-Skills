@@ -1,0 +1,9 @@
+{
+  "name": "visual-qa-skill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright driver for the visual-qa skill. Not published; installed once per machine.",
+  "dependencies": {
+    "playwright": "1.62.1"
+  }
+}

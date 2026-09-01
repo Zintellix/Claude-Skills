@@ -1,0 +1,4 @@
+node_modules/
+package-lock.json
+visual-qa-output/
+.claude/visual-qa/

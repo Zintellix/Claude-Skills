@@ -1,11 +1,11 @@
 {
-  "name": "swarm-skill",
+  "name": "dev-skills",
   "owner": { "name": "Zintellix" },
   "plugins": [
     {
-      "name": "swarm-skill",
+      "name": "dev-skills",
       "source": "./",
-      "description": "Multi-agent codebase audit skill: spawns parallel subagents to find security, performance, test, architecture, and dead-code issues, then synthesizes a prioritized fix plan."
+      "description": "A growing toolkit of Claude Code skills for everyday development workflows: swarm (multi-agent codebase audits) and visual-qa (screenshot-driven UX review), with more skills added over time."
     }
   ]
 }
